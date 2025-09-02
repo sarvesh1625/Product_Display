@@ -1,0 +1,37 @@
+.label {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.btn {
+  padding: 10px;
+  background-color: rgb(112, 116, 102);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background-color: rgb(90, 94, 82);
+}
+
+.text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+.container{
+  width:400px;
+  align-content: center;
+  align-items: center;
+
+}
